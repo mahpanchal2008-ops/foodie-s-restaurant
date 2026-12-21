@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Foodie's Restaurant</title>
+	<link rel="stylesheet"href="style.css">
+</head>
+<body>
+	<header>
+	<h1>Foodie's Restaurant</h1>
+	<nav>
+		<a href="#home">Home</a>
+		<a href="#menu">Menu</a>
+		<a href="#about">About</a>
+		<a href="#contact">Contact</a>
+	</nav>
+	</header>
+	<section id="home">
+	<h2>Welcome to Foodie's Restaurant!</h2>
+	<p>Delicious Food,Happpy Life!</p>
+	<button onclick="orderFood()">Order Now</button>
+	</section>
+	<section id="menu">
+	<h2>Our Menu</h2>
+	<p>Pizza......................Rs.150</p>
+	<p>Burger..................Rs.110</p>
+	<p>Fries.....................Rs.80</p>
+	<p>Sandwich...................Rs.90</p>
+	</section>
+	<section id="about">
+	<h2>About us</h2>
+	<p>We serve fresh and delicious food with love and care.</p>
+	</section>
+	<section id="contact">
+	<h2>Contact Us</h2>
+	<p>Email:foodies@gmail.com</p>
+	<p>Phone:9876543210</p>
+	<section>
+	<section id="menu">
+	<h2>Our special menu</h2>
+	<div class="food">
+		<h3>🍕Pizza</h3>
+		<img src="pizza.png"width="130">
+		<p>Chessey and delicious</p>
+		<b>Rs.150</b>
+	</div>
+	<div class="food">
+		<h3>🍔Burger</h3>
+		<img src="burger.png"width="130">
+		<p>Fresh and tasty</p>
+		<b>Rs.100</b>
+	</div>
+	<div class="food">
+		<h3>🍟French Fries</h3>
+		<img src="fries.png"width="130">
+		<p>crispy and yummy</p>
+		<b>Rs.80</b>
+	</div>
+	<footer>
+	<p>2026 Foodie's Restaurant</p>
+	</footer>
+	<script src="script.js"></script>
+</body>
+</html>
